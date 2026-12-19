@@ -1,0 +1,1 @@
+わんこそばAFK|1.0.0|WankosobaAFK.exe|https://raw.githubusercontent.com/wankosobasan/wankosoba-launcher/main/WankosobaAFK.exe|放置・自動キー入力ツール
