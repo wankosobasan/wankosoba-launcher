@@ -1,1 +1,5 @@
-わんこそばAFK|1.0.0|WankosobaAFK.exe|https://raw.githubusercontent.com/wankosobasan/wankosoba-launcher/main/WankosobaAFK.exe|放置・自動キー入力ツール
+わんこそばAFK|1.0.0|わんこそばAFK.exe|auto|放置・自動キー入力ツール
+アカウント切り替え|1.0.0|アカウント切り替え.exe|auto|ワンクリックでアカウント切替
+ラマロット|1.0.0|ラマロット.exe|auto|自動操作ツール
+タグスイッチ|1.02|Ver.1.02わんこそばtagswitch.exe|auto|タグ切り替えツール
+
