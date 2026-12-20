@@ -2,3 +2,4 @@
 アカウント切り替え|1.0.0|account_switcher.exe|auto|ワンクリックでアカウント切替
 ラマロット|1.0.0|ramarot.exe|auto|自動操作ツール
 ラグスイッチ|1.02|tagswitch.exe|auto|ラグスイッチツール
+Fortnite同時起動|1.0.0|WankosobaSplitArc.exe|auto|PC版とクラウド版を1画面に分割起動・操作ロックできるツール
