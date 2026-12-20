@@ -1,4 +1,4 @@
-わんこそばAFK|1.0.0|wankosoba_afk.exe|auto|放置・自動キー入力ツール
+わんこそばAFK|1.0.0|window_auto_toolk.exe|auto|放置・自動キー入力ツール
 アカウント切り替え|1.0.0|account_switcher.exe|auto|ワンクリックでアカウント切替
 ラマロット|1.0.0|ramarot.exe|auto|自動操作ツール
 ラグスイッチ|1.02|tagswitch.exe|auto|ラグスイッチツール
